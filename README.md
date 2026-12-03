@@ -5,7 +5,7 @@
 
 Papers I'm reading, synced from my [Zotero](https://www.zotero.org/) library.
 
-98 papers read in the last year
+99 papers read in the last year
 
 ![Reading Activity](assets/activity.svg)
 
@@ -13,6 +13,10 @@ Papers I'm reading, synced from my [Zotero](https://www.zotero.org/) library.
 ![Journals](assets/journals.svg)
 
 <a id="2026"></a>
+
+## December 2026
+
+- [Working with Agentic `Teammates': When a New Organizational Actor Collides with the Human Ecosystem of Work](https://arxiv.org/pdf/2609.29901)
 
 ## November 2026
 
@@ -241,9 +245,7 @@ Papers I'm reading, synced from my [Zotero](https://www.zotero.org/) library.
 
 - [GraphMERT: Efficient and Scalable Distillation of Reliable Knowledge Graphs from Unstructured Data](https://arxiv.org/abs/2510.09580v1) — Belova, Xiao, Tuli, Jha (2025)
   > *Researchers have pursued neurosymbolic artificial intelligence (AI) applications for nearly three decades because symbolic components provide abstraction while neural components provide...*
-- [Triton: An Intermediate Language and Compiler for Tiled Neural Network Computations](https://doi.org/10.1145/3315508.3329973) — Tillet, Kung, Cox (2019)
-  > *The validation and deployment of novel research ideas in the field of Deep Learning is often limited by the availability of efficient compute kernels for certain basic primitives.*
 
 ---
 
-*Last synced: 2026-12-02*
+*Last synced: 2026-12-03*

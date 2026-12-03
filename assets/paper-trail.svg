@@ -382,7 +382,8 @@
   <rect x="766" y="34" width="11" height="11" rx="2" ry="2" fill="#ebedf0"><title>2026-11-29: 0 papers</title></rect>
   <rect x="766" y="48" width="11" height="11" rx="2" ry="2" fill="#ebedf0"><title>2026-11-30: 0 papers</title></rect>
   <rect x="766" y="62" width="11" height="11" rx="2" ry="2" fill="#ebedf0"><title>2026-12-01: 0 papers</title></rect>
-  <rect x="766" y="76" width="11" height="11" rx="2" ry="2" fill="#ebedf0"><title>2026-12-02: 0 papers</title></rect>
+  <rect x="766" y="76" width="11" height="11" rx="2" ry="2" fill="#9be9a7"><title>2026-12-02: 1 papers</title></rect>
+  <rect x="766" y="90" width="11" height="11" rx="2" ry="2" fill="#ebedf0"><title>2026-12-03: 0 papers</title></rect>
   <text x="693" y="150" text-anchor="end" class="legend">Less</text>
   <rect x="698" y="140" width="11" height="11" rx="2" ry="2" fill="#ebedf0"/>
   <rect x="713" y="140" width="11" height="11" rx="2" ry="2" fill="#9be9a7"/>
@@ -449,17 +450,17 @@
   <line x1="200" y1="200" x2="136.36038969321072" y2="263.6396103067893" stroke="#d0d7de" stroke-width="1"/>
   <line x1="200" y1="200" x2="110.0" y2="200.0" stroke="#d0d7de" stroke-width="1"/>
   <line x1="200" y1="200" x2="136.36038969321072" y2="136.36038969321072" stroke="#d0d7de" stroke-width="1"/>
-  <polygon points="200.0,110.0 215.7227272522656,184.27727274773443 219.05882352941177,200.0 213.47662335908478,213.47662335908478 200.0,219.05882352941177 186.52337664091522,213.47662335908478 180.94117647058823,200.0 186.52337664091522,186.52337664091522" fill="#9be9a7" fill-opacity="0.5" stroke="#40c463" stroke-width="2"/>
+  <polygon points="200.0,110.0 215.67932427848433,184.3206757215157 219.04347826086956,200.0 213.46577261563948,213.46577261563948 200.0,219.04347826086956 186.53422738436052,213.46577261563948 180.95652173913044,200.0 186.53422738436052,186.53422738436052" fill="#9be9a7" fill-opacity="0.5" stroke="#40c463" stroke-width="2"/>
   <circle cx="200.0" cy="110.0" r="4" fill="#40c463"/>
-  <circle cx="215.7227272522656" cy="184.27727274773443" r="4" fill="#40c463"/>
-  <circle cx="219.05882352941177" cy="200.0" r="4" fill="#40c463"/>
-  <circle cx="213.47662335908478" cy="213.47662335908478" r="4" fill="#40c463"/>
-  <circle cx="200.0" cy="219.05882352941177" r="4" fill="#40c463"/>
-  <circle cx="186.52337664091522" cy="213.47662335908478" r="4" fill="#40c463"/>
-  <circle cx="180.94117647058823" cy="200.0" r="4" fill="#40c463"/>
-  <circle cx="186.52337664091522" cy="186.52337664091522" r="4" fill="#40c463"/>
+  <circle cx="215.67932427848433" cy="184.3206757215157" r="4" fill="#40c463"/>
+  <circle cx="219.04347826086956" cy="200.0" r="4" fill="#40c463"/>
+  <circle cx="213.46577261563948" cy="213.46577261563948" r="4" fill="#40c463"/>
+  <circle cx="200.0" cy="219.04347826086956" r="4" fill="#40c463"/>
+  <circle cx="186.53422738436052" cy="213.46577261563948" r="4" fill="#40c463"/>
+  <circle cx="180.95652173913044" cy="200.0" r="4" fill="#40c463"/>
+  <circle cx="186.53422738436052" cy="186.53422738436052" r="4" fill="#40c463"/>
   <text x="200.0" y="60.0" text-anchor="middle" class="label">arXiv</text>
-  <text x="200.0" y="75.0" text-anchor="middle" class="value">(68)</text>
+  <text x="200.0" y="75.0" text-anchor="middle" class="value">(69)</text>
   <text x="288.3883476483185" y="111.61165235168157" text-anchor="start" class="label">NEJM AI</text>
   <text x="288.3883476483185" y="126.61165235168157" text-anchor="start" class="value">(4)</text>
   <text x="325.0" y="200.0" text-anchor="start" class="label">12th</text>
@@ -478,5 +479,5 @@
   <text x="111.61165235168154" y="111.61165235168157" text-anchor="end" class="label">JAMIA Open</text>
   <text x="111.61165235168154" y="126.61165235168157" text-anchor="end" class="value">(1)</text>
   </g>
-  <text x="880" y="678" text-anchor="end" class="footer">98 papers · <a xlink:href="https://github.com/dejori/my-paper-trail" target="_blank"><tspan class="footer-link">paper-trail</tspan></a></text>
+  <text x="880" y="678" text-anchor="end" class="footer">99 papers · <a xlink:href="https://github.com/dejori/my-paper-trail" target="_blank"><tspan class="footer-link">paper-trail</tspan></a></text>
 </svg>
