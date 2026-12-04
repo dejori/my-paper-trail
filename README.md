@@ -5,7 +5,7 @@
 
 Papers I'm reading, synced from my [Zotero](https://www.zotero.org/) library.
 
-99 papers read in the last year
+100 papers read in the last year
 
 ![Reading Activity](assets/activity.svg)
 
@@ -16,6 +16,10 @@ Papers I'm reading, synced from my [Zotero](https://www.zotero.org/) library.
 
 ## December 2026
 
+- [Small Heads, Strong Decisions: A Controlled Study of Typed-Decision Models](http://arxiv.org/abs/2611.15592) — Rastogi, Saravia (2026)
+  > *In September 2026, TypeSafe announced Jev as the first model in its System One category: unstructured state goes in, and typed, calibrated decisions that software can use directly come out.*
+- [Measuring AI Agents as Teammates with Collaborative Intelligence](http://arxiv.org/abs/2611.02633) — Wu, Pappu, Zou, Kim, Mao, Zhou, Yu, Chen, Zou (2026)
+  > *Progress in AI is often measured by what a single model can do on its own.*
 - [Working with Agentic `Teammates': When a New Organizational Actor Collides with the Human Ecosystem of Work](https://arxiv.org/pdf/2609.29901)
 
 ## November 2026
@@ -237,15 +241,7 @@ Papers I'm reading, synced from my [Zotero](https://www.zotero.org/) library.
   > *Reinforcement learning from verifiable rewards (RLVR) has recently gained attention for its ability to elicit self-evolved reasoning capabilitie from base language models without explicit reasoning...*
 - [A Primer on Reinforcement Learning in Medicine for Clinicians Check for updates](https://doi.org/10.1038/s41746-024-01316-0) — Jayaraman, Desman, Sabounchi, Nadkarni, Sakhuja
   > *Reinforcement Learning (RL) is a machine learning paradigm that enhances clinical decision-making for healthcare professionals by addressing uncertainties and optimizing sequential treatment...*
-- The promises and pitfalls of reinforcement learning in healthcare 1 — Gottesman, Johansson, Komorowski, Faisal, Sontag, Doshi-Velez, Celi
-
-<a id="2025"></a>
-
-## October 2025
-
-- [GraphMERT: Efficient and Scalable Distillation of Reliable Knowledge Graphs from Unstructured Data](https://arxiv.org/abs/2510.09580v1) — Belova, Xiao, Tuli, Jha (2025)
-  > *Researchers have pursued neurosymbolic artificial intelligence (AI) applications for nearly three decades because symbolic components provide abstraction while neural components provide...*
 
 ---
 
-*Last synced: 2026-12-03*
+*Last synced: 2026-12-04*
